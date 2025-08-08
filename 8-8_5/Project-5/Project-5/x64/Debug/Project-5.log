@@ -1,0 +1,12 @@
+﻿  main.cpp
+C:\Users\g2035\Desktop\8-8work\8-8_5\Project-5\main.cpp(49,13): warning C4244: “return”: 从“double”转换到“float”，可能丢失数据
+C:\Users\g2035\Desktop\8-8work\8-8_5\Project-5\main.cpp(93,11): warning C4473: “scanf_s”: 没有为格式字符串传递足够的参数
+      C:\Users\g2035\Desktop\8-8work\8-8_5\Project-5\main.cpp(93,11):
+      占位符和其参数预计 2 可变参数，但提供的却是 1 参数
+      C:\Users\g2035\Desktop\8-8work\8-8_5\Project-5\main.cpp(93,11):
+      缺失的可变参数 2 为格式字符串“%c”所需
+      C:\Users\g2035\Desktop\8-8work\8-8_5\Project-5\main.cpp(93,11):
+      此参数用作缓冲区大小
+  
+C:\Users\g2035\Desktop\8-8work\8-8_5\Project-5\main.cpp(80,14): warning C4101: “i”: 未引用的局部变量
+  Project-5.vcxproj -> C:\Users\g2035\Desktop\8-8work\8-8_5\Project-5\x64\Debug\Project-5.exe
